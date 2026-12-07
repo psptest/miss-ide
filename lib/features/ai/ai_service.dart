@@ -205,6 +205,12 @@ class AIService {
       apiEndpoint: '',  // 将在初始化时加载
       modelId: 'openclaw',
     ),
+    'Agnes AI': AIModelConfig(
+    name: 'Agnes AI',
+    provider: 'openai',
+    apiEndpoint: 'https://apihub.agnes-ai.com/v1/chat/completions',
+    modelId: 'agnes-3.0-flash',
+  ),
   };
 
   /// 项目模板库
