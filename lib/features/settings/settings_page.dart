@@ -27,6 +27,7 @@ class _SettingsPageState extends State<SettingsPage> {
     {'name': 'GPT-4', 'url': 'https://platform.openai.com', 'desc': 'OpenAI'},
     {'name': 'Claude', 'url': 'https://console.anthropic.com', 'desc': 'Anthropic'},
     {'name': 'Ollama', 'url': 'http://localhost:11434', 'desc': '本地部署'},
+    {'name': 'Agnes AI','url': 'https://apihub.agnes-ai.com','desc': 'Agnes 3.0 Flash',},
   ];
 
   @override
